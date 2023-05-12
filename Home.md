@@ -1,7 +1,7 @@
 # What's Katanas?
 - Katanas is a plugin for [Paper](https://papermc.io/), [Bukkit](https://dev.bukkit.org/) and [Spigot](https://www.spigotmc.org/)
 - Textures are **Automatically** downloaded
-- Visit [Gallery]() page for more images & crafting recipes!
+- Visit [Gallery](https://github.com/GreeFoxTheDev/Katanas/wiki/Gallery) page for more images & crafting recipes!
 - Visit [Added items](https://github.com/GreeFoxTheDev/Katanas/wiki/Added-items) page for what items were added!
 - For download, visit [download page]() or Modrinth, Spigot or Paper Hangar
 
