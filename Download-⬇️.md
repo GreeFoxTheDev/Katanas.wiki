@@ -1,6 +1,6 @@
 You should **always** download the latest version, older version are here just for archiving/testing purposes
 
-More info on [Modrinth](https://modrinth.com/plugin/katanas/versions)
+More info on [Modrinth](https://modrinth.com/plugin/katanas/versions) 🔧
 
 - Katanas [1.3 (latest)](https://cdn-raw.modrinth.com/data/tyOX4Ada/versions/u2hlK2vj/Katanas.jar) - May 12, 2023
 
